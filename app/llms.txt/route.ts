@@ -8,7 +8,7 @@ export const dynamic = "force-static";
 
 export function GET() {
   const lines: string[] = [
-    "# AI Solution Blog",
+    "# AISolution Blog",
     "",
     "> Экспертный блог AISolution (Ташкент): разборы ИИ-рынка Узбекистана и Центральной Азии, стартапов, инструментов и внедрения ИИ в бизнес. Это мнение компании; каждая статья подписана автором и содержит ссылки на источники.",
     "",

@@ -10,7 +10,7 @@ const mono = JetBrains_Mono({ subsets: ["latin", "cyrillic"], variable: "--font-
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  title: "Admin — AI Solution Blog",
+  title: "Admin — AISolution Blog",
   robots: { index: false, follow: false, nocache: true }
 };
 

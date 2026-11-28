@@ -41,7 +41,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     metadataBase: new URL("https://blog.aisolution.uz"),
     title: {
       default: t.metaTitle,
-      template: "%s — AI Solution Blog"
+      template: "%s — AISolution Blog"
     },
     description: t.metaDescription,
     keywords: ["aisolution", "ai solution", "анализ технологического рынка", "обзоры нейросетей", "обзоры программ", "ai стартапы узбекистан", "texnologiya bozori tahlili", "dasturlar sharhi", "внедрение ии в бизнес", "ии в узбекистане", "ai bozori oʻzbekiston", "оценка стартапов"],
@@ -51,19 +51,19 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     // Raster icons first: Google Search needs a crawlable PNG/ICO, size a multiple of 48px.
     icons: {
       icon: [
-        { url: "/brand/favicon-192.png?v=7", sizes: "192x192", type: "image/png" },
-        { url: "/brand/favicon-96.png?v=7", sizes: "96x96", type: "image/png" },
-        { url: "/brand/favicon-48.png?v=7", sizes: "48x48", type: "image/png" },
-        { url: "/favicon.ico?v=7", sizes: "48x48" }
+        { url: "/brand/favicon-192.png?v=8", sizes: "192x192", type: "image/png" },
+        { url: "/brand/favicon-96.png?v=8", sizes: "96x96", type: "image/png" },
+        { url: "/brand/favicon-48.png?v=8", sizes: "48x48", type: "image/png" },
+        { url: "/favicon.ico?v=8", sizes: "48x48" }
       ],
-      shortcut: "/favicon.ico?v=7",
-      apple: { url: "/brand/apple-touch-icon.png?v=7", sizes: "180x180", type: "image/png" }
+      shortcut: "/favicon.ico?v=8",
+      apple: { url: "/brand/apple-touch-icon.png?v=8", sizes: "180x180", type: "image/png" }
     },
     openGraph: {
       title: t.metaTitle,
       description: t.metaDescription,
       url: `https://blog.aisolution.uz/${locale}`,
-      siteName: "AI Solution Blog",
+      siteName: "AISolution Blog",
       images: ["/og-image.png?v=2"],
       type: "website",
       locale: locale === "ru" ? "ru_RU" : "uz_UZ"
@@ -111,7 +111,7 @@ export default async function LocaleLayout({ children, params }: Props) {
               <img className="brand-logo-light" src="/brand/mark-on-light.png" alt="" width={28} height={28} />
             </span>
             <div>
-              <strong>AI Solution Blog</strong>
+              <strong>AISolution Blog</strong>
               <small>{t.footerTagline}</small>
             </div>
           </div>

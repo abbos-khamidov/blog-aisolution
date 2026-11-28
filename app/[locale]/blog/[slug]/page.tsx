@@ -51,7 +51,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   const author = resolveAuthor(post.author);
 
-  // The layout appends " — AI Solution Blog" (19 chars); drop it when the result would be cut off in the SERP.
+  // The layout appends " — AISolution Blog" (19 chars); drop it when the result would be cut off in the SERP.
   const longTitle = post.title.length + 19 > 62;
   const ogImage = post.cover ?? "/og-image.png?v=2";
 

@@ -7,7 +7,7 @@ export interface Author {
   image: string; // /authors/<key>.jpg, relative to /public
   sameAs: string[]; // LinkedIn, Threads, GitHub, Telegram — feeds Person.sameAs in jsonld.ts
   isFounder: boolean;
-  /** Set for guest authors from a partner company: Person.worksFor points there instead of AI Solution. */
+  /** Set for guest authors from a partner company: Person.worksFor points there instead of AISolution. */
   organization?: { name: string; url: string };
 }
 
@@ -17,7 +17,7 @@ export interface Author {
  * this is the guard against fake bylines from claude.md, задача 2.
  *
  * Students are added here the same way, with isFounder: false. Their
- * affiliation to the AI Solution Organization is derived from isFounder,
+ * affiliation to the AISolution Organization is derived from isFounder,
  * not stored twice — see lib/jsonld.ts (задача 5).
  */
 export const authors: Record<string, Author> = {
@@ -29,8 +29,8 @@ export const authors: Record<string, Author> = {
     },
     alternateName: "Abbos Khamidov",
     role: {
-      ru: "Founder AI Solution",
-      uz: "AI Solution asoschisi"
+      ru: "Founder AISolution",
+      uz: "AISolution asoschisi"
     },
     bio: {
       ru: "Собирает продуктовые и рыночные сигналы в жесткие выводы: где есть спрос, где только презентация и что реально можно строить.",
@@ -51,8 +51,8 @@ export const authors: Record<string, Author> = {
       uz: "Muallif, TezCode"
     },
     bio: {
-      ru: "Автор материалов TezCode в блоге AI Solution.",
-      uz: "AI Solution blogida TezCode materiallari muallifi."
+      ru: "Автор материалов TezCode в блоге AISolution.",
+      uz: "AISolution blogida TezCode materiallari muallifi."
     },
     image: "/authors/abdulaziz-ermatov.jpg",
     sameAs: [],

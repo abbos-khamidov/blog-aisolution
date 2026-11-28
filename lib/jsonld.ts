@@ -36,6 +36,7 @@ export function authorUrl(locale: Locale, authorKey: string): string {
 type IdRef = { "@id": string };
 
 export interface OrganizationNode {
+  alternateName: string[];
   "@type": "Organization";
   "@id": string;
   name: string;
@@ -108,7 +109,8 @@ export function buildOrganizationNode(): OrganizationNode {
   return {
     "@type": "Organization",
     "@id": ORGANIZATION_ID,
-    name: "AI Solution",
+    name: "AISolution",
+    alternateName: ["AI Solution", "aisolution"],
     url: MAIN_ORIGIN,
     logo: { "@type": "ImageObject", url: `${MAIN_ORIGIN}/logo.png` },
     sameAs: ORGANIZATION_SAME_AS,
@@ -142,7 +144,7 @@ export function buildWebsiteNode(): WebsiteNode {
     "@type": "WebSite",
     "@id": WEBSITE_ID,
     url: BLOG_ORIGIN,
-    name: "AI Solution Blog",
+    name: "AISolution Blog",
     publisher: { "@id": ORGANIZATION_ID },
     inLanguage: [...locales]
   };
