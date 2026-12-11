@@ -1,0 +1,78 @@
+---
+title: "RAG nima: AIni kompaniya ma'lumotlari bilan ishlashga o'rgatish"
+description: "RAG nima oddiy tilda: AI hujjatlaringiz, narxlar va qoidalaringiz bo'yicha qanday javob beradi, nega qo'shimcha o'qitishdan yaxshi va qayerda xato qiladi."
+slug: "rag-nima"
+lang: "uz"
+publishedAt: "2026-12-11"
+author: "aisolution"
+topicCluster: "reviews"
+keywords: ["rag nima", "rag ai", "retrieval augmented generation", "bilimlar bazasi bo'yicha ai", "hujjatlar bo'yicha chatbot", "biznes uchun ai o'zbekiston"]
+rating: 8.0
+translationOf: "chto-takoe-rag"
+serviceLink: "/contacts"
+cover: "/covers/rag-nima.png"
+draft: false
+---
+
+> Model internetni biladi. Lekin u sizning narxlaringizni, qaytarish qoidalaringizni va mijozingizni bilmaydi.
+
+RAG nima — deyarli har qanday jiddiy «biznes uchun AI» loyihasi shu savoldan boshlanadi. RAG (Retrieval-Augmented Generation, qidiruv bilan generatsiya) — bu model javob berishdan oldin hujjatlaringizdan kerakli bo'laklarni topadigan va keyin ularga tayanib javob beradigan yondashuv. Atamani Facebook AI tadqiqotchilari 2020-yilgi ilmiy ishda kiritgan. Bizning pozitsiyamiz: ko'pchilik kompaniyalar uchun RAG — AIni o'z ma'lumotlari bilan ishlashga majbur qilishning eng amaliy usuli. Bu shunchaki «PDF o'qiydigan chatbot» emas — bu modelni qayta o'qitmasdan unga kompaniyangiz haqida xotira berish usuli.
+
+## Nega model kompaniyangizni «bilmaydi»
+
+Katta til modeli ma'lum bir sanagacha yig'ilgan ommaga ochiq matnlarning ulkan hajmida o'qitilgan. Bu to'plamda ichki hujjatlaringiz yo'q: narxlar ro'yxati, shartnoma shartlari, reglamentlar, buyurtmalar tarixi. Shuning uchun modeldan qaytarish siyosatingiz haqida so'rasangiz, u yo bilmasligini halol aytadi, yoki — yomonrog'i — ishonch bilan haqiqatga o'xshash javob o'ylab topadi.
+
+Buni tuzatishning ikki yo'li bor: modelni o'z ma'lumotlaringizda qo'shimcha o'qitish yoki savol paytida unga ularga kirish imkonini berish. RAG — ikkinchi yo'l.
+
+## RAG oddiy tilda qanday ishlaydi
+
+Ochiq kitob bilan imtihonni tasavvur qiling. Talaba darslikni yod olmaydi, balki kerakli sahifani topib, unga qarab javob beradi. RAG ham xuddi shunday tuzilgan:
+
+1. **Bilimlarni yig'amiz.** Kompaniya hujjatlari — reglamentlar, narxlar, ko'p beriladigan savollarga javoblar, mahsulot tavsiflari — tizimga yuklanadi.
+2. **Bo'laklarga bo'lamiz.** Uzun hujjatlar ma'no bo'yicha kichik bo'laklarga ajratiladi.
+3. **Indekslaymiz.** Har bir bo'lak ma'noning raqamli ko'rinishiga aylantiriladi, shunda keyin ma'nosi o'xshash matnlarni tez topish mumkin — savoldagi so'zlar boshqacha bo'lsa ham.
+4. **Topilganga tayanib javob beramiz.** Savol kelganda tizim eng mos bo'laklarni topib, ularni savol bilan birga modelga beradi. Model ularga tayanib javob beradi va javob qaysi hujjatdan olinganini ko'rsatishi mumkin.
+
+## RAG yoki qo'shimcha o'qitish
+
+**RAG mos keladi,** agar bilimlar tez-tez o'zgarsa (narxlar, qoldiqlar, qoidalar), javob manbasini ko'rsatish muhim bo'lsa va hujjatlarga kirishni ajratish kerak bo'lsa. Bilimlarni yangilash — shunchaki hujjatni almashtirish demakdir.
+
+**Qo'shimcha o'qitish mos keladi,** agar yangi faktlar qo'shish emas, model javobining uslubi, formati yoki ohangini o'zgartirish kerak bo'lsa. U qimmatroq va har bir o'zgarishda modelni qayta o'qitishni talab qiladi.
+
+Amalda ko'p yechimlar faktlar uchun RAGdan, kerak bo'lsa, uslub uchun esa kichik sozlashdan foydalanadi.
+
+## RAG allaqachon qayerda ishlayapti
+
+- **Mijozlarni qo'llab-quvvatlash:** dolzarb narxlar, yetkazib berish va qaytarish shartlari bo'yicha javoblar.
+- **Messenjerlarda savdo:** masalan, [Repli AI sharhimiz](/uz/blog/repli-ai-sharhi) ma'lumotlariga ko'ra, bu startap bot biznesning o'zi yuklagan ma'lumotlar bo'yicha javob berishi uchun RAGdan foydalanadi.
+- **Ichki bilimlar bazasi:** xodim ta'til reglamenti yoki xarid jarayoni haqida so'raydi va hujjatga havola bilan javob oladi.
+- **Hujjatlar bilan ishlash:** shartnomalar va yo'riqnomalarda kerakli bandni qidirish.
+
+## RAG qayerda xato qiladi
+
+RAG — sehr emas. Javob sifati hujjatlar va qidiruv sifati bilan cheklangan:
+
+- **Eskirgan yoki bir-biriga zid hujjatlar.** Agar bazada narxlarning uchta versiyasi bo'lsa, model noto'g'risini olishi mumkin.
+- **Skanlar va jadvallar.** Yomon tanilgan matn va murakkab jadvallar ko'pincha noto'g'ri javoblar beradi.
+- **Noto'g'ri bo'lish.** Agar asosiy shart ikki bo'lak chegarasida qolsa, tizim uni topmasligi mumkin.
+- **Kirish huquqlari.** Mijozlar uchun bot ichki hujjatlarni, xodim esa boshqalarning maoshlarini topmasligi kerak. Bu haqda — [AIga qaysi ma'lumotlarni bermaslik kerak](/uz/blog/aiga-qaysi-malumotlarni-bermaslik-kerak) maqolasida.
+- **Tekshiruv yo'q.** To'g'ri javoblari bilan haqiqiy savollar to'plamisiz tizim ishlayaptimi-yo'qmi, tushunib bo'lmaydi. Buni qanday qilishni [AI sifatini baholash](/uz/blog/ai-sifatini-baholash) maqolasida ko'rib chiqqanmiz.
+
+## Bu O'zbekiston uchun nimani anglatadi
+
+Mahalliy biznesning o'ziga xosligi bor: hujjatlar va muloqot ko'pincha ikki tilda olib boriladi, mijozlar esa o'zbek va rus aralash, lotin va kirillda yozadi. Yaxshi RAG-tizim o'zbek tilida berilgan savolga rus tilidagi reglamentdan javob topishi kerak — va buni mijozlarning haqiqiy savollarida alohida tekshirish kerak.
+
+## Nimadan boshlash kerak
+
+1. **Bitta bilim sohasini tanlang** — masalan, yetkazib berish haqida mijozlarga javoblar.
+2. **Hujjatlarni tartibga keltiring:** bitta dolzarb versiya, uni yangilaydigan tushunarli egasi.
+3. **To'g'ri javoblari bilan 50–100 ta haqiqiy savol yig'ing** — bu sizning testingiz.
+4. **Manbaga havola bilan javob talab qiling** — shunda tekshirish va ishonish osonroq.
+5. **Kirish huquqlarini** ishga tushirishdan keyin emas, oldin sozlang.
+
+## Bizning bahoyimiz: 10 dan 8.0
+
+RAGni AI o'z ma'lumotlari bilan ishlashini xohlaydigan biznes uchun birinchi qadam sifatida baholaymiz. Ijobiy tomonlari: bilimlarni yangilash oson, javoblarni manba bilan tasdiqlash mumkin, modelni qayta o'qitish shart emas. Salbiy tomonlari: natija bevosita hujjatlardagi tartibga bog'liq va tekshiruv hamda kirishni sozlashni talab qiladi. Natija — «zo'r»: ko'pchilik kompaniyalar uchun bu eng amaliy start.
+
+**Manbalar:**
+- [Lewis et al.: Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks, arXiv:2005.11401 (2020)](https://arxiv.org/abs/2005.11401)
