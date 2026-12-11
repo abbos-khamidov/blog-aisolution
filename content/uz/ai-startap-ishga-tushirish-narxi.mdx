@@ -1,0 +1,69 @@
+---
+title: "AI startapni ishga tushirish narxi: API, GPU va yashirin xarajatlar"
+description: "AI startapni ishga tushirish narxi aslida qancha? Byudjetni ko'ramiz: jamoa, API yoki o'z GPU, infratuzilma, ma'lumotlar va unutiladigan yashirin xarajatlar."
+slug: "ai-startap-ishga-tushirish-narxi"
+lang: "uz"
+publishedAt: "2026-12-11"
+author: "aisolution"
+topicCluster: "market"
+keywords: ["ai startapni ishga tushirish narxi", "ai startap xarajatlari", "ai api xarajatlari", "startap uchun gpu", "ai yunit iqtisodiyoti", "o'zbekiston startap"]
+rating: 4.0
+translationOf: "skolko-stoit-zapusk-ai-startapa"
+serviceLink: "/contacts"
+cover: "/covers/ai-startap-ishga-tushirish-narxi.png"
+draft: false
+---
+
+> AI-mahsulotni ishga tushirish arzonlashdi. Uni ming mijoz uchun ishlab turgan holda ushlash — yo'q.
+
+AI startapni ishga tushirish narxi qancha? Ommabop javob — «deyarli hech narsa»: APIni uladi, dam olish kunlarida interfeys yozdi, mahsulot tayyor. Bu faqat birinchi demo-versiya uchun to'g'ri. Hali 2020-yilda a16z fondi hamkorlari AI-kompaniyalarning yalpi marjasi ko'pincha oddiy dasturiy ta'minotnikidan pastroq ekanini ko'rsatgan — taxminan 50–60 foiz, solishtirma SaaS-bizneslarda esa 60–80 foiz va undan yuqori. Bizning pozitsiyamiz: arzon kirish — arzon biznes emas. Bu shunchaki byudjetdagi «API» qatori emas — bu har bir mijoz bilan birga o'sadigan xarajatlar.
+
+## Byudjet nimalardan tashkil topadi
+
+**1. Jamoa.** Deyarli har doim eng katta modda. Kodning bir qismini AI yozsa ham, mahsulotni tushunadigan, sifat uchun javob beradigan va sotadigan odamlar kerak. AI dasturchilarga talablarni qanday o'zgartirayotgani haqida [AI dasturchilarni almashtiradimi](/uz/blog/ai-dasturchilarni-almashtiradimi) maqolasida yozganmiz.
+
+**2. Hisoblashlar: API yoki o'z GPU.** Modelga har bir so'rov pul turadi — API orqali ishlaganda to'lov odatda qayta ishlangan matn hajmi (tokenlar) uchun, kiruvchi va chiquvchi alohida olinadi. So'rov va javoblar qancha uzun va mijozlar qancha ko'p bo'lsa, hisob shuncha yuqori.
+
+**3. Infratuzilma.** Xosting, ma'lumotlar bazalari, hujjatlar ombori, vektor qidiruv, monitoring, zaxira nusxalar. Alohida olganda moddalar kichik, birgalikda — sezilarli.
+
+**4. Ma'lumotlar.** O'qitish yoki sifatni tekshirish uchun ma'lumotlarni yig'ish, tozalash va belgilash ko'pincha asoschilar kutganidan qimmatga tushadi. Ma'lumot belgilaydigan kompaniyalarning biznesi aynan shunga qurilgan — masalan, [Unitlab AI](/uz/blog/unitlab-ai-sharhi).
+
+**5. Sifatni baholash va xavfsizlik.** Test to'plamlari, javoblarni odamlar tomonidan tekshirish, ma'lumotlarni himoya qilish. Busiz mahsulotni jiddiy mijozlarga sotib bo'lmaydi — batafsil [AI sifatini baholash](/uz/blog/ai-sifatini-baholash) va [AIga qaysi ma'lumotlarni bermaslik kerak](/uz/blog/aiga-qaysi-malumotlarni-bermaslik-kerak) maqolalarida.
+
+**6. Savdo va yuridik masalalar.** Shartnomalar, shaxsga doir ma'lumotlarni qayta ishlash siyosati, marketing, asoschining uchrashuvlarga ketadigan vaqti. Bu xarajatlar har qanday startapda bor, lekin AIda ular ko'pincha model haqidagi gaplar orasida unutiladi.
+
+## API yoki o'z GPU
+
+Boshida deyarli har doim API foydaliroq: faqat ishlatganingiz uchun to'laysiz, qimmat uskunani ushlab turmaysiz va darhol kuchli modellarni olasiz. O'z GPUlari yoki GPUli serverlarni ijaraga olish yuklama barqaror va katta bo'lganda, ma'lumotlarni o'z infratuzilmangiz ichida saqlash talablari bo'lganda yoki vazifaga moslab o'qitilgan model kerak bo'lganda o'zini oqlay boshlaydi. Lekin GPU bilan birga ularga xizmat ko'rsata oladigan muhandislar ham keladi — bu ham xarajat.
+
+## Unutiladigan yashirin xarajatlar
+
+- **Uzun kontekst.** Har safar modelga suhbatning butun tarixi va barcha hujjatlarni yuborish qimmat. Xarajatlar hisob kelguncha sezdirmasdan o'sadi.
+- **Takrorlar va xatolar.** Qayta yaratishga to'g'ri kelgan so'rovlar ham to'lanadi.
+- **Zanjirdagi inson.** Javoblarni xodim tekshirishi — bu «bepul sifat» emas, maosh.
+- **Modellarni almashtirish.** Yetkazib beruvchilar model versiyalarini yangilaydi va foydalanishdan chiqaradi. Har bir o'tish — sifatni qaytadan tekshirish.
+- **Mijozlarni qo'llab-quvvatlash.** AI-mahsulot tushuntirish, sozlash va bahsli javoblarni tahlil qilishni talab qiladi.
+
+## Yunit-iqtisodiyotni qanday hisoblash kerak
+
+Asosiy formula oddiy: bitta mijozga oyiga xizmat ko'rsatish narxi u to'laydigan summadan sezilarli past bo'lishi kerak. Shartli misol — raqamlar tushunarli bo'lishi uchun o'ylab topilgan: agar mijoz oyiga 2 000 ta so'rov qilsa va bitta so'rov barcha qo'shimcha xarajatlari bilan sizga 2 sent tursa, hisoblashlar bir mijozga oyiga $40 ga tushadi. Agar obuna $50 tursa, qolgan hamma narsa — jamoa, qo'llab-quvvatlash, savdo — uchun $10 qoladi. Bu reklama boshlash uchun emas, optimallashtirish uchun signal.
+
+Investorlar birinchi navbatda aynan yunit-iqtisodiyotga qaraydi — buni [AI startaplarga investitsiya](/uz/blog/ai-startaplarga-investitsiya) maqolasida batafsil ko'rib chiqqanmiz.
+
+## Bu O'zbekiston uchun nimani anglatadi
+
+Mahalliy jamoalar ishlab chiqish narxi va operatsion xarajatlarda yutadi. Lekin hisoblashlar va API deyarli har doim dollarda to'lanadi, mamlakat ichidagi mijozlar esa so'mda to'laydi — bu narxga qo'shish kerak bo'lgan valyuta xavfi. Boshlang'ich xarajatlarning bir qismini grantlar va qo'llab-quvvatlash dasturlari yopishi mumkin — ular haqida [IT Park Ventures](/uz/blog/it-park-ventures-30-million-ga-osdi-ai-ga-8-foiz) va [prezident tanlovlari](/uz/blog/president-tech-ai-award-2026-6-million-qayerdan-olish) haqidagi maqolalarda yozganmiz.
+
+## Sifatni yo'qotmasdan qanday tejash mumkin
+
+1. API bilan boshlang va yondashuvni faqat raqamlar buni oqlaganda o'zgartiring.
+2. Oddiy vazifalar uchun kichikroq modellardan, kuchlilaridan esa faqat kerak bo'lgan joyda foydalaning.
+3. Takrorlanadigan javoblarni keshlang va modelga ortiqcha kontekst yubormang.
+4. Bitta so'rov narxini birinchi kundan — u muammoga aylanmasidan oldin hisoblang.
+
+## Bizning bahoyimiz: 10 dan 4.0
+
+«AI startapni ishga tushirish deyarli hech narsa turmaydi» degan ommabop tezisni baholaymiz. Birinchi versiya haqiqatan arzon, lekin hisoblashlar, ma'lumotlar, sifat va qo'llab-quvvatlash xarajatlari mijozlar bilan birga o'sadi, AI-mahsulotlarning marjasi esa ko'pincha oddiy dasturiy ta'minotnikidan past. Natija — «zaif»: boshlash arzon, lekin biznes qurish arzon emas.
+
+**Manbalar:**
+- [a16z: The New Business of AI (and How It's Different From Traditional Software) — Martin Casado, Matt Bornstein (2020)](https://a16z.com/the-new-business-of-ai-and-how-its-different-from-traditional-software/)

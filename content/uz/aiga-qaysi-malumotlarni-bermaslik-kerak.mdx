@@ -1,0 +1,72 @@
+---
+title: "AIga qaysi ma'lumotlarni bermaslik kerak: startaplar xavfsizligi"
+description: "AIga qaysi ma'lumotlarni bermaslik kerak? Sizib chiqish, prompt injection va shaxsga doir ma'lumotlar qonuni — startaplar va kompaniyalar uchun oddiy qoidalar."
+slug: "aiga-qaysi-malumotlarni-bermaslik-kerak"
+lang: "uz"
+publishedAt: "2026-12-11"
+author: "aisolution"
+topicCluster: "market"
+keywords: ["aiga qaysi ma'lumotlarni bermaslik kerak", "ai xavfsizligi", "prompt injection", "chatgpt ma'lumotlar sizishi", "shaxsga doir ma'lumotlar o'zbekiston", "korporativ ma'lumotlar ai"]
+rating: 2.5
+translationOf: "kakie-dannye-nelzya-peredavat-ii"
+serviceLink: "/security"
+cover: "/covers/aiga-qaysi-malumotlarni-bermaslik-kerak.png"
+draft: false
+---
+
+> Chat oynasi daftarga o'xshaydi. Lekin unga qo'ygan hamma narsangiz birovning serveriga ketdi.
+
+AIga qaysi ma'lumotlarni bermaslik kerak — bu savolni ko'pchilik xodimlar chatbotga shartnoma, mijozlar ro'yxati yoki kod bo'lagini qo'yishdan oldin o'zlariga bir marta ham bermaydi. Berish kerak edi. Xavf model ma'lumotlarni «o'g'irlashida» emas. Xavf shundaki, siz ularni qayerda saqlanishi, kim ko'rishi va qanday ishlatilishini bilmasdan tashqi xizmatga o'zingiz berasiz. Bizning pozitsiyamiz: AI bilan ishlashda xavfsizlik texnologiyadan emas, oddiy qoidadan boshlanadi — kompaniya tashqarisiga nimani chiqarish mumkin, nimani mumkin emas. Bu shunchaki IT-masala emas — bu mijozlar oldidagi javobgarlik masalasi.
+
+## Uchta asosiy xavf
+
+**1. Ma'lumotlar tashqariga chiqadi.** Ommaviy chatbot — boshqa kompaniyaning xizmati. Ma'lumotlarni saqlash va ishlatish shartlari turli mahsulotlarda turlicha. Masalan, OpenAI API va korporativ tariflar orqali yuborilgan ma'lumotlar sukut bo'yicha modellarni o'qitish uchun ishlatilmasligini ma'lum qiladi. Lekin chatbotlarning iste'molchi versiyalarida yozishmalardan foydalanish sozlamalarini alohida tekshirish kerak. Shaxsiy akkauntdan foydalanadigan xodim odatda bu haqda o'ylamaydi.
+
+**2. Prompt injection — matn orqali hujum.** Xalqaro OWASP ilovalar xavfsizligi loyihasi prompt injectionni katta til modellaridagi ilovalar uchun asosiy xavflar ro'yxatida birinchi o'ringa qo'yadi. Mohiyati oddiy: buzg'unchi model o'qiydigan matnga — xatga, hujjatga, veb-sahifaga — ko'rsatmalar yashiradi. Agar AI-agentning pochta yoki CRMga kirish huquqi bo'lsa, bunday yashirin buyruq uni ma'lumot berishga yoki hech kim so'ramagan harakatni bajarishga majbur qilishi mumkin.
+
+**3. Shaxsga doir ma'lumotlar qonunini buzish.** O'zbekistonda «Shaxsga doir ma'lumotlar to'g'risida»gi Qonun amal qiladi. Mijozlar ma'lumotlari — ismlar, telefonlar, pasport ma'lumotlari, xaridlar tarixi — kimgadir va qayergadir berilishi mumkin emas. Qonun alohida O'zbekiston fuqarolarining shaxsga doir ma'lumotlarini saqlash joyiga talablarni belgilaydi. Bunday bazani huquqiy asossiz tashqi AI-xizmatga yuborish — faqat obro' uchun emas, yuridik xavf hamdir.
+
+## Tashqi AI-xizmatlarga nimani bermaslik kerak
+
+Xodimlar uchun oddiy qoida:
+
+- **Mijozlar va xodimlarning shaxsga doir ma'lumotlari** — telefoni bilan F.I.SH., pasportlar, manzillar, tibbiy ma'lumotlar.
+- **Parollar, kirish kalitlari, API tokenlari** — kod yoki loglarda tasodifan qolganlari ham.
+- **Tijorat siri** — shartlari bilan shartnomalar, e'lon qilinmagan moliyaviy hisobotlar, aniq mijozlar uchun narxlar, strategiya.
+- **Asosiy mahsulotlarning manba kodi** — agar xizmat yetkazib beruvchi bilan korporativ kelishuv bo'lmasa.
+- **Mijozlar shartnoma bo'yicha sizga ishongan ma'lumotlar** — ularni berish NDAni buzishi mumkin.
+
+## Xodimlarning odatiy xatolari
+
+Ko'pincha sizib chiqish yomon niyatdan emas, odatdan boshlanadi. Xatoni tushunish uchun loglarni chatbotga qo'yishadi — ichida esa kirish tokenlari bor. «Xulosa qilib berish» uchun butun CRM eksportini yuklashadi, garchi vazifa uchun bitta ustun kerak bo'lsa ham. Ish pochtasini o'qiydigan, kim yaratgani noma'lum brauzer kengaytmalarini o'rnatishadi. Hamkasbga chatga ochiq havolani yuborishadi — va uni havolani olgan har kim o'qiy oladi. Bularning hammasi xavfsizlik siyosatining bitta sahifasi va o'n daqiqalik jamoa brifingi bilan hal qilinadi.
+
+## Nima mumkin — va qanday
+
+Bu AIdan foydalanib bo'lmaydi degani emas. Mumkin va kerak — lekin to'g'ri:
+
+- **Anonimlashtiring.** Ismlar, telefonlar va summalarni shartli qiymatlarga almashtiring — ko'p vazifalar uchun model ularga muhtoj emas.
+- **Xodimlarning shaxsiy akkauntlari emas, ma'lumotlarni saqlash shartlari tushunarli bo'lgan korporativ tariflar va APIdan foydalaning.**
+- **Nozik vazifalar uchun o'z infratuzilmangiz ichidagi modellarni ko'rib chiqing** — [open-source modellar va ularning maxfiylik uchun afzalliklari](/uz/blog/open-source-ai-va-yopiq-modellar) haqida alohida maqolada yozganmiz.
+- **AI-agentlarning huquqlarini cheklang.** Yetkazib berish haqidagi savollarga javob beradigan agentga buxgalteriyaga kirish kerak emas. Ma'lumotlar bilan ishlash nega muhimligi haqida [biznes uchun AI agentlar](/uz/blog/biznes-uchun-ai-agentlar) maqolasida yozganmiz.
+
+## Bu startaplar uchun nega ayniqsa muhim
+
+Startap ishonch bilan yashaydi. Mijozlar ma'lumotlarining bitta sizib chiqishi AIda tejalgan butun byudjetdan qimmatga tushishi mumkin. Bundan tashqari, investorlar va yirik mijozlar ma'lumotlar bilan ishlash siyosati haqida tobora ko'proq bitimdan oldin so'ramoqda. «Bu haqda o'ylamaganmiz» degan javob muzokaralarni zaif metrikalardan tezroq yopadi. O'zbekistonda ma'lumotlarni tartibga solish texnologiyalarga qanday yetib olayotgani haqida [O'zbekiston AIni tartibga solyapti](/uz/blog/ozbekiston-aini-tartibga-solyapti-nihoyat-masala-hype-emas-data) maqolasida yozganmiz.
+
+## Bir sahifalik minimal siyosat
+
+1. Kompaniyada qaysi AI-xizmatlarga ruxsat berilgan — va qaysi akkauntlar orqali.
+2. Ularga qanday turdagi ma'lumotlarni qo'yish taqiqlangan.
+3. AI-agentlarning kirish huquqlari uchun kim javob beradi va ular qanday tekshiriladi.
+4. Agar ma'lumotlar baribir chiqib ketsa, nima qilish kerak.
+
+Agar bunday sahifa bo'lmasa — uni birinchi AI-agentni ulashdan oldin yozish kerak.
+
+## Bizning bahoyimiz: 10 dan 2.5
+
+Kompaniyada AI bilan ishlash qoidalari bo'lmaganda keng tarqalgan «shunchaki chatbotga qo'yish» amaliyotini baholaymiz. Bu qulay va tez, lekin sizib chiqish xavfi, shaxsga doir ma'lumotlar bo'yicha yuridik xavflar va matn orqali hujumlarga zaiflikni yaratadi. Natija — «zaif». Yaxshi xabar: bu qimmat tizimlar bilan emas, tushunarli siyosat, anonimlashtirish va korporativ tariflar bilan tuzatiladi.
+
+**Manbalar:**
+- [OWASP Top 10 for Large Language Model Applications](https://owasp.org/www-project-top-10-for-large-language-model-applications/)
+- [OpenAI: Enterprise privacy](https://openai.com/enterprise-privacy/)
+- [O'zbekiston Respublikasining «Shaxsga doir ma'lumotlar to'g'risida»gi Qonuni (lex.uz)](https://lex.uz/docs/4396419)
