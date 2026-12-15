@@ -7,6 +7,12 @@ export interface Author {
   image: string; // /authors/<key>.jpg, relative to /public
   sameAs: string[]; // LinkedIn, Threads, GitHub, Telegram — feeds Person.sameAs in jsonld.ts
   isFounder: boolean;
+  /**
+   * The author's canonical profile on the main site. When set, Person.@id and
+   * Person.url point there, so the blog and aisolution.uz describe one person
+   * instead of two (search engines and AI answers otherwise split the entity).
+   */
+  profile?: { id: string; url: string; image: string };
   /** Set for guest authors from a partner company: Person.worksFor points there instead of AISolution. */
   organization?: { name: string; url: string };
 }
@@ -23,22 +29,34 @@ export interface Author {
 export const authors: Record<string, Author> = {
   "abbas-khamidov": {
     key: "abbas-khamidov",
+    // The URL key stays "abbas-khamidov": posts on the server reference it.
     name: {
-      ru: "Abbas Khamidov",
-      uz: "Abbas Khamidov"
+      ru: "Аббос Хамидов",
+      uz: "Abbos Khamidov"
     },
     alternateName: "Abbos Khamidov",
     role: {
-      ru: "Founder AISolution",
-      uz: "AISolution asoschisi"
+      ru: "Основатель и CEO AISolution",
+      uz: "AISolution asoschisi va CEO"
     },
     bio: {
       ru: "Собирает продуктовые и рыночные сигналы в жесткие выводы: где есть спрос, где только презентация и что реально можно строить.",
       uz: "Mahsulot va bozor signallarini qat'iy xulosalarga aylantiradi: qayerda talab bor, qayerda faqat taqdimot va nimani real qurish mumkin."
     },
-    image: "/authors/abbas-khamidov.svg",
-    sameAs: [],
-    isFounder: true
+    // Byte-identical copy of the main site's portrait, so one face goes with the name everywhere.
+    image: "/authors/abbos-khamidov.jpg",
+    sameAs: [
+      "https://aisolution.uz/abbos-khamidov",
+      "https://www.linkedin.com/in/abbos-khamidov-8a469a212/",
+      "https://github.com/abbos-khamidov",
+      "https://career.habr.com/adamsmidov"
+    ],
+    isFounder: true,
+    profile: {
+      id: "https://aisolution.uz/abbos-khamidov#person",
+      url: "https://aisolution.uz/abbos-khamidov",
+      image: "https://aisolution.uz/team/abbos-khamidov-2026.jpg"
+    }
   },
   "abdulaziz-ermatov": {
     key: "abdulaziz-ermatov",

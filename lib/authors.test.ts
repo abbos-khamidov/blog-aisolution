@@ -5,7 +5,8 @@ describe("authors registry", () => {
   it("has abbas-khamidov as the founder", () => {
     const author = resolveAuthor("abbas-khamidov");
     expect(author.isFounder).toBe(true);
-    expect(author.name.ru).toContain("Abbas");
+    expect(author.name.ru).toBe("Аббос Хамидов");
+    expect(author.profile?.id).toBe("https://aisolution.uz/abbos-khamidov#person");
   });
 
   it("throws UnknownAuthorError with a readable message for an unregistered key", () => {
