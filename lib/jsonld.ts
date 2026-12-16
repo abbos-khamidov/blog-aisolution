@@ -14,7 +14,8 @@ export const ORGANIZATION_ID = `${MAIN_ORIGIN}/#organization`;
 export const WEBSITE_ID = `${BLOG_ORIGIN}/#website`;
 
 export function personId(authorKey: string): string {
-  return `${MAIN_ORIGIN}/about/${authorKey}#person`;
+  const profile = listAuthors().find((author) => author.key === authorKey)?.profile;
+  return profile?.id ?? `${MAIN_ORIGIN}/about/${authorKey}#person`;
 }
 
 export function articleId(locale: Locale, slug: string): string {
@@ -52,6 +53,8 @@ export interface PersonNode {
   "@id": string;
   name: string;
   alternateName?: string;
+  url?: string;
+  image?: string;
   jobTitle: string;
   worksFor?: IdRef | { "@type": "Organization"; name: string; url: string };
   affiliation?: IdRef;
@@ -128,6 +131,8 @@ export function buildPersonNode(author: Author): PersonNode {
     "@id": personId(author.key),
     name: author.name.ru,
     alternateName: author.alternateName,
+    url: author.profile?.url,
+    image: author.profile?.image,
     jobTitle: author.role.ru,
     worksFor: author.isFounder
       ? { "@id": ORGANIZATION_ID }

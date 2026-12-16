@@ -46,11 +46,19 @@ const nextConfig = {
       ekonomika: "market",
       obuchenie: "education"
     };
-    return Object.entries(moved).map(([from, to]) => ({
-      source: `/:locale(ru|uz)/cluster/${from}`,
-      destination: `/:locale/cluster/${to}`,
-      permanent: true
-    }));
+    return [
+      ...Object.entries(moved).map(([from, to]) => ({
+        source: `/:locale(ru|uz)/cluster/${from}`,
+        destination: `/:locale/cluster/${to}`,
+        permanent: true
+      })),
+      // The founder's author page used to live here and is still in Bing's index.
+      {
+        source: "/:locale(ru|uz)/authors/abbos-khamidov",
+        destination: "/:locale/authors/abbas-khamidov",
+        permanent: true
+      }
+    ];
   },
   async headers() {
     // The admin panel and its API are also never indexed or cached by anyone in between.
