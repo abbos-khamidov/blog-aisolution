@@ -1,0 +1,77 @@
+---
+title: "Fine-tuning yoki RAG: modelni qachon qayta o'qitish kerak"
+description: "Fine-tuning yoki RAG — 2026-yilda biznes nimani tanlashi kerak: qayta o'qitish qachon o'rinli, faktlar uchun nega deyarli doim RAG yaxshiroq va narxi."
+slug: "fine-tuning-yoki-rag"
+lang: "uz"
+publishedAt: "2026-12-22"
+author: "aisolution"
+topicCluster: "reviews"
+keywords: ["fine-tuning yoki rag", "modelni qayta o'qitish", "fine-tuning llm", "rag yoki fine-tuning", "lora", "biznes uchun ai"]
+rating: 5.0
+translationOf: "fine-tuning-ili-rag"
+serviceLink: "/contacts"
+cover: "/covers/fine-tuning-yoki-rag.png"
+draft: false
+---
+
+> «Keling, modelni o'z ma'lumotlarimizda qayta o'qitamiz» — agar birinchi aytilsa, AI loyihasidagi eng qimmat gap.
+
+Fine-tuning yoki RAG — biznes AI o'z bilimlari bilan ishlashini istaganda asosiy texnik tanlov. Qayta o'qitish (fine-tuning) modelning o'zini o'zgartiradi, RAG esa savol paytida unga kerakli hujjatlarni beradi. 2026-yilda bu bahs ko'p jihatdan hal bo'ldi: hatto OpenAI ham o'z hujjatlariga ko'ra ommaviy fine-tuning platformasini yopmoqda — yangi foydalanuvchilar uchun u allaqachon yopiq, mavjud mijozlar esa 2027-yil 6-yanvargacha o'qitishni ishga tushira oladi. Bizning pozitsiyamiz: faktlar uchun deyarli doim RAG'ni tanlang, qayta o'qitishni esa model xulq-atvori uchun qoldiring. Bu shunchaki «bir ishni qilishning ikki usuli» emas — bular turli vazifalarning yechimi.
+
+## Ular nimasi bilan farq qiladi
+
+**RAG** — ochiq kitob bilan imtihon. Model o'zgarmaydi, lekin javobdan oldin hujjatlaringizning mos bo'laklarini oladi. Bu qanday ishlashini [«RAG nima»](/uz/blog/rag-nima) maqolasida batafsil ko'rib chiqqanmiz, bunday bo'laklar ombori haqida esa — [vektor ma'lumotlar bazasi](/uz/blog/vektor-malumotlar-bazasi) haqidagi maqolada.
+
+**Fine-tuning** — modelni sizning «savol — to'g'ri javob» misollaringizda qo'shimcha o'qitish. Model ichki parametrlarini o'zgartiradi va uzun ko'rsatmalarsiz kerakli uslub va formatda javob bera boshlaydi.
+
+## Tadqiqotlar nima deydi
+
+2023-yilda Microsoft tadqiqotchilari ikkala yondashuvni bilim talab qiladigan vazifalarda solishtirdi (ish EMNLP 2024 konferensiyasida nashr etilgan). Xulosa aniq: qayta o'qitish ozgina yaxshilanish beradi, RAG esa barqaror yutadi — model o'qitishda ko'rgan faktlarda ham, mutlaqo yangi faktlarda ham. Mualliflar alohida qayd etishdiki, modellar oddiy qayta o'qitish orqali yangi faktlarni yomon o'zlashtiradi: ularga bitta faktni ko'plab ifodalarda ko'rsatish kerak.
+
+Oddiy qilib aytganda: qayta o'qitish modelga narxlar ro'yxatingiz yoki reglamentingizni «yuklash»ning yomon usuli.
+
+## Qayta o'qitish baribir qachon kerak
+
+Muammo bilimda emas, xulq-atvorda bo'lsa, fine-tuning yaxshi:
+
+- **Qat'iy format.** Model har doim ma'lum tuzilmadagi JSON bilan javob berishi yoki shablonni xatosiz to'ldirishi kerak.
+- **Barqaror ohang va uslub.** Minglab javoblar brendning bitta ovozida — va uzun ko'rsatmadan qisqaroq.
+- **Tor tasniflash.** Masalan, murojaatlarni 30 ta toifaga ajratish, bunda aniqlik va tezlik muhim.
+- **Katta hajmlarda tezlik va narx.** Qayta o'qitilgan kichik model uzun promptli katta modelni almashtirib, millionlab so'rovlarda arzonroq turishi mumkin.
+
+OpenAI hujjatlarida qayta o'qitishning uch turi tasvirlangan: to'g'ri javoblar misollarida (SFT), «yaxshiroq — yomonroq javob» juftliklarida (DPO) va javoblarni alohida tekshiruvchi baholaydigan mustahkamlash bilan (RFT). Kompaniya qayta o'qitishni prompt muhandisligi va sifat tekshiruvi tizimi o'rniga emas, ular bilan birga ishlatishni tavsiya qiladi.
+
+## Qayta o'qitish nega arzonlashdi — lekin baribir birinchi qadam emas
+
+2021-yilda taklif qilingan LoRA usuli butun modelni emas, oz sonli qo'shimcha parametrlarni o'qitish imkonini beradi. Mualliflar GPT-3 uchun bu o'qitiladigan parametrlar sonini 10 000 marta, GPU xotirasiga ehtiyojni esa uch marta kamaytirishini ko'rsatdi. Shu tufayli Llama, Mistral yoki Qwen kabi ochiq modelni bitta videokartada qayta o'qitish mumkin. Ochiq modellar haqida batafsil — [«Open-source AI va yopiq modellar»](/uz/blog/open-source-ai-va-yopiq-modellar) maqolasida.
+
+Lekin arzon o'qitish asosiy xarajatlarni bekor qilmaydi:
+
+- **Ma'lumotlar.** Yuzlab yoki minglab sifatli misollar kerak — ularni kimdir yig'ishi va tekshirishi kerak.
+- **Eskirish.** Narxlar o'zgardi — model buni bilmaydi, qayta o'qitish kerak.
+- **Manbaga havola yo'q.** RAG javob qaysi hujjatdan olinganini ko'rsata oladi, qayta o'qitilgan model esa yo'q.
+- **Platformaga qaramlik xavfi.** OpenAI misoli ko'rsatadi: qayta o'qitish servisi yopilishi mumkin, modelni esa ko'chirishga to'g'ri keladi.
+
+## Qanday tanlash kerak: oddiy qoida
+
+1. **Model faktlarni bilmaydi** → RAG.
+2. **Faktlar tez-tez o'zgaradi** → RAG.
+3. **Javob manbasini ko'rsatish kerak** → RAG.
+4. **Model hammasini biladi, lekin noto'g'ri format yoki ohangda javob beradi** → avval prompt va misollar, keyin qayta o'qitish.
+5. **Bir xil so'rovlarning ulkan hajmi** → kichik modelni qayta o'qitishni ko'rib chiqish mumkin.
+
+Amalda yetuk tizimlar ko'pincha birlashtiradi: faktlar uchun RAG, format uchun yengil qayta o'qitish.
+
+## Bu O'zbekiston uchun nimani anglatadi
+
+O'zbek tili uchun qayta o'qitish masalasi ko'proq ko'tariladi: ochiq modellar unda ingliz yoki rus tilidagidan yomonroq gapiradi. Bu yerda sifatli o'zbekcha matnlarda qayta o'qitish haqiqatan ham yordam berishi mumkin — lekin aynan til va uslub uchun, kompaniya haqidagi bilimlar uchun emas. Natijani haqiqiy savollarda tekshirish kerak, buni [AI sifatini baholash](/uz/blog/ai-sifatini-baholash) maqolasida tasvirlaganmiz.
+
+## Bizning bahoyimiz: 10 dan 5.0
+
+Qayta o'qitishni «AI'ni o'z ma'lumotlarimizga o'rgatmoqchi» bo'lgan biznes uchun birinchi qadam sifatida baholaymiz. Afzalliklari: barqaror format va ohang beradi, katta hajmdagi so'rovlarni arzonlashtirishi mumkin, LoRA esa o'qitishni ommabop qildi. Kamchiliklari: yangi faktlarni yomon qo'shadi, sifatli ma'lumot va o'zgarishlarda qayta o'qitishni talab qiladi, manbani ko'rsatmaydi, qayta o'qitish platformalari esa yopilishi mumkin. Xulosa — boshlang'ich nuqta sifatida «zaif»: RAG va promptlardan boshlang, qayta o'qitishni esa model xulq-atvoridagi aniq muammo uchun ulang.
+
+**Manbalar:**
+- [Ovadia va boshq. (Microsoft): Fine-Tuning or Retrieval? Comparing Knowledge Injection in LLMs, arXiv:2312.05934 / EMNLP 2024](https://arxiv.org/abs/2312.05934)
+- [OpenAI: Fine-tuning — hujjatlar (2026-yil dekabridagi platforma holati)](https://developers.openai.com/docs/guides/fine-tuning)
+- [OpenAI: Model optimization — hujjatlar](https://developers.openai.com/api/docs/guides/model-optimization)
+- [Hu va boshq.: LoRA: Low-Rank Adaptation of Large Language Models, arXiv:2106.09685 (2021)](https://arxiv.org/abs/2106.09685)
