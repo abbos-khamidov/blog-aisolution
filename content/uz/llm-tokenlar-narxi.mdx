@@ -1,0 +1,86 @@
+---
+title: "Tokenlar narxi: 2026-yilda LLM API xarajatlarini qanday hisoblash"
+description: "2026-yilda LLM API tokenlar narxi: OpenAI, Anthropic va Google narxlari, nega ruscha va o'zbekcha inglizchadan qimmat va hisobni qanday kamaytirish mumkin."
+slug: "llm-tokenlar-narxi"
+lang: "uz"
+publishedAt: "2026-12-22"
+author: "aisolution"
+topicCluster: "market"
+keywords: ["tokenlar narxi", "llm api narxi", "chatgpt api token narxi", "ai xarajatlari", "o'zbek tili tokenlar", "prompt caching"]
+rating: 7.5
+translationOf: "skolko-stoyat-tokeny-llm"
+serviceLink: "/contacts"
+cover: "/covers/llm-tokenlar-narxi.png"
+draft: false
+---
+
+> Bir xil savol o'zbekchada inglizchadagidan bir necha baravar qimmatga tushishi mumkin. Model til uchun qo'shimcha haq olmaydi — gap tokenlarda.
+
+Tokenlar narxi — AI-pilot ishlaydigan mahsulotga aylanganda biznes beradigan birinchi savol. Demoda tiyinlar sarflanadi, kuniga minglab mijozlarda esa API hisobi to'satdan byudjetdagi qatorga aylanadi. Yaxshi xabar: 2026-yilda narxlar shunchalik farq qiladiki, bir xil vazifani oyiga $5 yoki $50 ga hal qilish mumkin — hammasi model va arxitektura tanloviga bog'liq. Bizning pozitsiyamiz: aksariyat biznes vazifalari uchun LLM API narxi allaqachon arzon, lekin uni birinchi hisob bo'yicha emas, ishga tushirishdan oldin hisoblash kerak. Bu shunchaki «so'rov narxi» emas — bu mahsulot iqtisodiyoti.
+
+## Token nima va siz nima uchun to'laysiz
+
+Modellar matnni so'zlar bilan emas, tokenlar — so'z bo'laklari bilan o'qiydi va yozadi. OpenAI ma'lumotnomasida mo'ljal keltirilgan: inglizcha matn uchun bitta token taxminan to'rtta belgi. Siz ikki oqim uchun to'laysiz:
+
+- **Kiruvchi tokenlar** — modelga yuboradigan hamma narsangiz: ko'rsatma, suhbat tarixi, hujjatlar, mijoz savoli.
+- **Chiquvchi tokenlar** — model javobi. Ular deyarli doim kiruvchilardan bir necha baravar qimmat.
+
+Narxlar million token uchun ko'rsatiladi — $/1M.
+
+## Ruscha va o'zbekcha nega qimmatroq
+
+Aksariyat modellarning tokenizatorlari ingliz tiliga moslashtirilgan. 2023-yilda tokenizatorlarning «tillar o'rtasidagi adolatsizligi» haqidagi tadqiqot ma'nosi bir xil matn turli tillarda bir necha baravar ko'p token talab qilishi mumkinligini ko'rsatdi — ayrim tillar uchun farq 15 baravargacha yetdi. Kirill yozuvi va apostrofli o'zbek lotin yozuvi (o', g') odatda inglizchadan ko'proq bo'laklarga bo'linadi.
+
+Amaliy xulosa: narxni inglizcha kalkulyatorlar bo'yicha emas, o'zingizning haqiqiy ruscha va o'zbekcha matnlaringizda tekshiring.
+
+## 2026-yil oxiridagi narxlar: mo'ljallar
+
+Narxlar yiliga bir necha marta o'zgaradi, shuning uchun quyida — 2026-yil dekabridagi provayderlarning rasmiy sahifalari bo'yicha mo'ljallar. Byudjetni hisoblashdan oldin dolzarb raqamlarni tekshiring.
+
+- **OpenAI:** flagman GPT-5.5 — million kiruvchi token uchun $5 va million chiquvchi token uchun $30; ixcham GPT-5.4 mini — $0,75 va $4,50.
+- **Anthropic:** Claude Sonnet 5 — $2 va $10; flagman Claude Opus 5 — $5 va $25.
+- **Google:** bir qator Gemini modellarida 2026-yil 31-dekabrgacha kirish narxlari amal qiladi, 2027-yil 1-yanvardan esa yuqoriroq standart tariflar. Bu byudjetni nega «bir marta va abadiy» hisoblab bo'lmasligining misoli.
+
+Bitta provayderning flagman va ixcham modeli orasidagi farq — bir necha baravar. Murojaatlarni tasniflash, bilimlar bazasi bo'yicha qisqa javoblar yoki hujjatlardan ma'lumot ajratib olish uchun ko'pincha ixcham modellar yetarli.
+
+## Byudjetingizni qanday hisoblash kerak
+
+Formula oddiy:
+
+**(kiruvchi tokenlar × kirish narxi + chiquvchi tokenlar × chiqish narxi) × so'rovlar soni**
+
+Raqamlar tartibini tushunish uchun shartli misol (kompaniyaning haqiqiy ma'lumotlari emas): qo'llab-quvvatlash boti kuniga 1000 ta savolga javob beradi. Har bir so'rov — taxminan 2000 kiruvchi token (ko'rsatma, bilimlar bazasidan topilgan bo'laklar, savol) va 300 chiquvchi token. Oyiga bu taxminan 60 mln kiruvchi va 9 mln chiquvchi token. $2/$10 darajasidagi modelda bu oyiga taxminan $120 + $90 = $210. $5/$30 darajasidagi flagman modelda — taxminan $300 + $270 = $570. $0,75/$4,50 darajasidagi ixcham modelda — taxminan $45 + $40 = $85.
+
+Hatto qo'pol hisob ham ko'rsatadi: model tanlovi bir xil vazifada hisobni 5–7 baravar o'zgartiradi.
+
+## Xarajatlarni kamaytirishning beshta usuli
+
+**1. Promptni keshlash.** Agar har bir so'rov bir xil uzun ko'rsatma bilan boshlansa, provayderlar qayta ishlatilgan qism uchun oddiy narxning faqat bir qismini oladi — OpenAI va Anthropic'da aksariyat modellar uchun bu kirish narxining taxminan 10%.
+
+**2. Paketli qayta ishlash.** Agar javob darhol kerak bo'lmasa (sharhlarni tahlil qilish, arxivni tasniflash, tungi hisobotlar), OpenAI va Anthropic'dagi Batch API kirish va chiqishga 50% chegirma beradi.
+
+**3. Modellar bo'yicha yo'naltirish.** Oddiy savollar — ixcham modelga, murakkablari — flagmanga. Ko'pincha trafikning 80% ini arzon model yopadi.
+
+**4. Kamroq kontekst.** Butun bilimlar bazasini yubormang — faqat kerakli bo'laklarni topib uzating. Bu [RAG](/uz/blog/rag-nima) yondashuvining o'zi, u tokenlarni tejaydi va aniqlikni oshiradi.
+
+**5. Qisqaroq javoblar.** Ko'rsatmada javob uzunligini cheklang. Chiquvchi tokenlar — eng qimmati.
+
+## Unutiladigan yashirin xarajatlar
+
+- **Suhbat tarixi.** Uzun chatda har bir yangi so'rov butun yozishmani qaytadan yuboradi — narx har xabar bilan o'sadi.
+- **Fikrlaydigan modellar.** Javobdan oldin «o'ylaydigan» modellar fikrlashga qo'shimcha token sarflaydi va ular ham to'lanadi.
+- **Takrorlar va xatolar.** Muvaffaqiyatsiz so'rovlar, qayta urinishlar va testlar — ham tokenlar.
+- **Kurs va to'lov.** Hisoblar dollarda chiqariladi, O'zbekistondan to'lov esa xalqaro karta yoki vositachini talab qiladi.
+
+AI-mahsulot xarajatlarining umumiy manzarasini — API'dan GPU'gacha — [«AI-startapni ishga tushirish narxi»](/uz/blog/ai-startap-ishga-tushirish-narxi) maqolasida ko'rib chiqqanmiz. Agar hajmlar juda katta bo'lsa, API'ni ochiq modellarni o'zingizda joylashtirish bilan solishtirish kerak — qarang: [«Open-source AI va yopiq modellar»](/uz/blog/open-source-ai-va-yopiq-modellar).
+
+## Bizning bahoyimiz: 10 dan 7.5
+
+2026-yil oxiri holatiga ko'ra O'zbekistondagi biznes uchun LLM API'ning narx jihatidan ommabopligini baholaymiz. Afzalliklari: arzondan flagmangacha modellarning katta tanlovi, keshlash va paketli qayta ishlash hisobni bir necha baravar kamaytiradi, odatiy qo'llab-quvvatlash boti esa oyiga o'nlab yoki yuzlab dollarga tushadi. Kamchiliklari: narxlar tez-tez o'zgaradi, ruscha va o'zbekcha matnlar inglizchadan ko'proq token talab qiladi, O'zbekistondan dollarda to'lash noqulay, yashirin xarajatlarni esa kam baholash oson. Xulosa — «zo'r»: agar byudjetni o'z ma'lumotlaringizda oldindan hisoblasangiz, API orqali AI kichik biznesga ham yetadi.
+
+**Manbalar:**
+- [OpenAI: API pricing (2026-yil dekabr)](https://developers.openai.com/api/docs/pricing)
+- [Anthropic: Claude pricing — hujjatlar (2026-yil dekabr)](https://platform.claude.com/docs/en/about-claude/pricing)
+- [Google: Gemini API pricing](https://ai.google.dev/gemini-api/docs/pricing)
+- [OpenAI Help: What are tokens and how to count them?](https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them)
+- [Petrov va boshq.: Language Model Tokenizers Introduce Unfairness Between Languages, arXiv:2305.15425 (2023)](https://arxiv.org/abs/2305.15425)

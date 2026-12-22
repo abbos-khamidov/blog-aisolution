@@ -1,0 +1,80 @@
+---
+title: "Vektor ma'lumotlar bazasi: AI kerakli ma'lumotni qanday topadi"
+description: "Vektor ma'lumotlar bazasi oddiy tilda: AI ma'no bo'yicha qanday qidiradi, Qdrant va Pinecone pgvector'dan nimasi bilan farq qiladi va qachon Postgres yetarli."
+slug: "vektor-malumotlar-bazasi"
+lang: "uz"
+publishedAt: "2026-12-22"
+author: "aisolution"
+topicCluster: "reviews"
+keywords: ["vektor ma'lumotlar bazasi", "vektor baza nima", "pgvector", "qdrant", "embedding", "ma'no bo'yicha qidiruv"]
+rating: 7.0
+translationOf: "vektornye-bazy-dannyh"
+serviceLink: "/contacts"
+cover: "/covers/vektor-malumotlar-bazasi.png"
+draft: false
+---
+
+> Mijoz «buyurtmam qayerda» deb yozadi, bilimlar bazasida esa «yetkazib berish holati» deb yozilgan. Oddiy qidiruv jim qoladi. Vektor qidiruv topadi.
+
+Vektor ma'lumotlar bazasi — ma'lumotni so'zlar mosligi bo'yicha emas, ma'no bo'yicha qidiradigan ombor. Kompaniya hujjatlari bo'yicha javob beradigan AI-yordamchilarning aksariyati aynan shunga tayanadi. Bunga qiziqish nazariya emas: 2026-yil martida ochiq vektor bazasi Qdrant'ning Berlindagi ishlab chiquvchisi Series B raundida $50 mln jalb qilib, umumiy investitsiyalarni $87,8 mln ga yetkazdi. Bizning pozitsiyamiz: vektor qidiruv jiddiy AI loyihasining majburiy qismi, lekin alohida vektor bazasi hammaga ham kerak emas. Bu shunchaki «yana bitta ma'lumotlar bazasi» emas — bu AI kerakli narsani topadigan xotira.
+
+## AI nega ma'no bo'yicha qidirishi kerak
+
+Klassik qidiruv kalit so'zlar bo'yicha ishlaydi. Savol va hujjatda so'zlar har xil bo'lsa, u hech narsa topmaydi. Odamlar esa turlicha ifodalaydi: «pulni qaytaring», «qaytarib bermoqchiman», «вернуть деньги». Bilimlar bazasi bo'yicha javob beradigan AI-yordamchi uchun bu juda muhim: kerakli bo'lakni topmadi — noto'g'ri javob berdi yoki to'qib chiqardi.
+
+Shuning uchun vektor qidiruv [RAG](/uz/blog/rag-nima) yondashuvining yuragi: model javob berishdan oldin hujjatlaringizning mos bo'laklarini oladi.
+
+## Oddiy tilda qanday ishlaydi
+
+1. **Matn raqamlarga aylantiriladi.** Maxsus model (uni embedding modeli deyishadi) matn bo'lagini uzun raqamlar ro'yxatiga — vektorga aylantiradi. Masalan, OpenAI'ning uchinchi avlod embedding modellarida bu 1536 yoki 3072 ta raqam.
+2. **Ma'nosi o'xshash matnlar yonma-yon tushadi.** «Buyurtmam qayerda» va «yetkazib berish holati» umumiy so'z bo'lmasa ham yaqin vektor oladi.
+3. **Baza eng yaqin qo'shnilarni qidiradi.** Savol kelganda u ham vektorga aylantiriladi va baza eng yaqin bo'laklarni topadi.
+4. **Tez va taxminiy qidiradi.** Millionlab vektorlarni birma-bir ko'rib chiqish uzoq, shuning uchun maxsus indekslar ishlatiladi. Eng mashhuri — 2016-yilgi ilmiy ishda tasvirlangan HNSW: u deyarli aniq javobni soniyaning bir qismida topadi.
+
+## Bozorda kimlar bor
+
+- **Maxsus bazalar:** Qdrant, Milvus, Weaviate — ochiq kod, o'z serveringizda ishga tushirish mumkin. Pinecone — boshqariladigan bulutli servis, infratuzilma bilan provayderning o'zi shug'ullanadi.
+- **Odatiy bazalar uchun kengaytmalar:** PostgreSQL uchun pgvector. Uning 0.8.0 versiyasida indeksni iterativ skanerlash paydo bo'ldi — u filtrli qidiruvda baza keragidan kam natija qaytarish muammosini hal qiladi.
+- **Kutubxonalar:** Meta'ning FAISS'i — baza emas, o'xshash vektorlarni tez qidirish kutubxonasi, ko'plab yechimlar shu asosda qurilgan.
+
+## Sizga alohida vektor bazasi kerakmi
+
+O'zbekistondagi aksariyat kompaniyalar uchun halol javob — yo'q, hech bo'lmaganda boshida.
+
+**pgvector yetarli, agar:**
+- sizda allaqachon PostgreSQL bo'lsa;
+- hujjatlar yuz millionlab emas, minglab yoki yuz minglab bo'lak bo'lsa;
+- vektorlarni oddiy ma'lumotlar (mijozlar, buyurtmalar, kirish huquqlari) yonida saqlash muhim bo'lsa.
+
+**Maxsus bazaga qarash kerak, agar:**
+- hajm o'nlab va yuzlab million vektor bo'lsa;
+- katta yuklama ostida juda tez qidiruv kerak bo'lsa;
+- jamoada yana bitta tizimga xizmat ko'rsatishga tayyor odamlar bo'lsa.
+
+Ko'p uchraydigan xato — bazani tanlashdan boshlash. AI javobining sifati ko'proq hujjatlar qanday bo'laklarga bo'linganiga, qanchalik dolzarbligiga va embedding modeli tilingizni qanchalik yaxshi tushunishiga bog'liq.
+
+## Bu O'zbekiston uchun nimani anglatadi
+
+Bu yerda asosiy savol — tillar. Mijozlar ruscha, o'zbekcha lotin va kirill yozuvida, ko'pincha aralash yozadi. Embedding modeli o'zbekcha savolni ruscha hujjatdagi javobga yaqinlashtirishi kerak. Bu kafolatlanmagan va mijozlarning haqiqiy savollarida tekshiriladi — qanday qilib, buni [AI sifatini baholash](/uz/blog/ai-sifatini-baholash) maqolasida ko'rib chiqqanmiz.
+
+Ikkinchi savol — ma'lumotlar. Agar vektorlar tashqi bulutda yaratilsa, hujjatlaringiz matni o'sha yerga ketadi. U yerga nimani yuborib bo'lmasligini [AI'ga qaysi ma'lumotlarni bermaslik kerak](/uz/blog/aiga-qaysi-malumotlarni-bermaslik-kerak) maqolasida yozganmiz. Qdrant yoki pgvector kabi ochiq bazalarni o'z serveringizda ishga tushirish mumkin.
+
+## Nimadan boshlash kerak
+
+1. **Bitta vazifani oling** — masalan, mijozlarga yetkazib berish bo'yicha javoblar.
+2. **pgvector yoki platformangizning ichki qidiruvidan boshlang.**
+3. **50–100 ta haqiqiy savol yig'ing** va qidiruv to'g'ri bo'lakni topayotganini tekshiring.
+4. **Tilni tekshiring:** bir xil savollarni ruscha va o'zbekcha bering.
+5. **Bazani faqat tezlik yoki hajmga borib taqalganda almashtiring.**
+
+## Bizning bahoyimiz: 10 dan 7.0
+
+Vektor ma'lumotlar bazalarini o'z hujjatlari bo'yicha AI-yordamchi qurayotgan biznes uchun vosita sifatida baholaymiz. Afzalliklari: ma'no bo'yicha qidiruv so'z bo'yicha qidiruvdan sezilarli aniqroq, o'zingizda ishga tushirsa bo'ladigan yetuk ochiq yechimlar bor, pgvector esa yangi infratuzilmasiz boshlash imkonini beradi. Kamchiliklari: kichik va o'rta biznes uchun maxsus baza ko'pincha ortiqcha, qidiruv sifati embedding modeli va hujjatlardagi tartibga bog'liq, aralash o'zbekcha-ruscha matnni esa alohida tekshirish kerak. Xulosa — «o'rtacha»: texnologiya kerakli, lekin bazani tanlash birinchi emas, oxirgi qadam bo'lishi kerak.
+
+**Manbalar:**
+- [Qdrant: Series B announcement (12.03.2026)](https://qdrant.tech/blog/series-b-announcement/)
+- [SiliconANGLE: Qdrant raises $50M (12.03.2026)](https://siliconangle.com/2026/03/12/qdrant-raises-50m-bring-flexible-vector-search-production-ai-systems)
+- [PostgreSQL.org: pgvector 0.8.0 released](https://www.postgresql.org/about/news/pgvector-080-released-2952/)
+- [Malkov, Yashunin: HNSW, arXiv:1603.09320 (2016)](https://arxiv.org/abs/1603.09320)
+- [OpenAI: New embedding models and API updates (2024-yil yanvar)](https://openai.com/index/new-embedding-models-and-api-updates/)
+- [Meta: FAISS GitHub'da](https://github.com/facebookresearch/faiss)

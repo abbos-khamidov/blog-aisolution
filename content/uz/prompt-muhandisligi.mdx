@@ -1,0 +1,77 @@
+---
+title: "Prompt muhandisligi: AI'ga ishlaydigan so'rov qanday yoziladi"
+description: "Prompt muhandisligi 2026-yilda: «sehrli iboralar» nega ishlamay qoldi, kontekst muhandisligi nima va natija beradigan so'rovning beshta qoidasi."
+slug: "prompt-muhandisligi"
+lang: "uz"
+publishedAt: "2026-12-22"
+author: "aisolution"
+topicCluster: "education"
+keywords: ["prompt muhandisligi", "prompt qanday yoziladi", "ai'ga so'rov", "kontekst muhandisligi", "chatgpt uchun prompt", "o'zbekistonda ai"]
+rating: 7.5
+translationOf: "prompt-inzhiniring"
+serviceLink: "/contacts"
+cover: "/covers/prompt-muhandisligi.png"
+draft: false
+---
+
+> «Sen dunyodagi eng zo'r marketologsan» degan gap javobni yaxshilamaydi. Aniq topshiriq yaxshilaydi.
+
+Prompt muhandisligi — AI'ga so'rovni shunday yozish mahoratiki, model kerakli ishni birinchi urinishda bajarsin. Bir-ikki yil oldin bu atrofida «maxfiy iboralar» va yuzta tayyor prompt ro'yxatlari bilan kurslar sotilardi. 2025–2026-yillarda soha boshqa narsa haqida gapira boshladi — **kontekst muhandisligi** haqida: muhimi sehrli ibora emas, model topshiriq bilan birga qanday ma'lumot olishi. Bizning pozitsiyamiz: prompt muhandisligi o'lmadi, u ulg'aydi. Bu shunchaki «to'g'ri so'zlar» emas — bu topshiriqni yangi xodimga tushuntirgandek aniq qo'yish mahorati.
+
+## 2026-yilga kelib nima o'zgardi
+
+Hozirgi modellar ChatGPT'ning ilk versiyalariga qaraganda oddiy tilni ancha yaxshi tushunadi. «Senga choychaqa beraman» yoki «chuqur nafas ol» kabi hiylalar deyarli hech narsa bermaydi. Aksincha, boshqa narsa tobora ko'proq hal qiladi: so'rovga qanday ma'lumot, misol va cheklovlar qo'ydingiz.
+
+Anthropic 2025-yil sentyabrida buni AI-agentlar uchun «samarali kontekst muhandisligi» haqidagi maqolasida tasvirlab berdi. Asosiy fikr: kuchli modelda minimal promptdan boshlash, model qayerda xato qilishini kuzatish va aynan shu xatolar uchun ko'rsatma va misollar qo'shish. Kompaniya ikki chekkadan alohida ogohlantiradi — har bir vaziyat uchun qattiq skript va juda noaniq ko'rsatmalar. Kerakli narsa «to'g'ri balandlik»: aniq, lekin mayda nazoratsiz.
+
+Thoughtworks kontekst muhandisligini o'zining Technology Radar'iga alohida texnika sifatida kiritdi. Atama moda so'z bo'lishdan to'xtab, muhandislik amaliyotiga aylandi.
+
+## Prompt va kontekst: farqi nimada
+
+- **Prompt** — topshiriqning ifodasi: nima qilish, qaysi formatda, kim uchun.
+- **Kontekst** — model topshiriq bilan birga ko'radigan hamma narsa: hujjatlar, misollar, yozishmalar tarixi, mijoz ma'lumotlari, kompaniya qoidalari.
+
+Kerakli kontekstsiz mukammal ifoda ishonchli, lekin to'qilgan javob beradi. To'g'ri hujjatlar bilan o'rtacha ifoda ko'pincha ishlaydigan natija beradi. Shuning uchun biznes yechimlari [RAG](/uz/blog/rag-nima) yondashuvi asosida quriladi: model javob berishdan oldin bilimlar bazasidan kerakli bo'laklarni oladi.
+
+## Ishlaydigan so'rovning beshta qoidasi
+
+Bu tamoyillar OpenAI va Anthropic'ning rasmiy qo'llanmalarida bir xil tasvirlangan — va ular o'ylagandan soddaroq.
+
+**1. Yangi xodimga yozgandek yozing.** Model kompaniyangizni, mijozlaringizni va ichki atamalaringizni bilmaydi. Maqsadni tushuntiring: «post yoz» emas, «yuridik firmaning Telegram kanali uchun post yoz, o'quvchilar — kichik biznes egalari, maqsad — konsultatsiyaga yozilish».
+
+**2. Umid emas, material bering.** Narxlar bo'yicha javob kerakmi — narxlar ro'yxatini qo'ying. Kompaniya uslubidagi xat kerakmi — ikkita yaxshi xatni ilova qiling. Model ko'rgan narsasi bilan a'lo ishlaydi va ko'rmaganini yomon taxmin qiladi.
+
+**3. Natija namunasini ko'rsating.** Kerakli formatning bir-ikkita namunasi bir abzats tavsifdan yaxshiroq ishlaydi. Buni few-shot deyishadi: model tuzilma, ohang va uzunlikni takrorlaydi.
+
+**4. Ko'rsatma va ma'lumotni ajrating.** Topshiriqni hujjatdan aniq belgilar — sarlavha, qo'shtirnoq yoki teglar bilan ajrating. Shunda model sizning ko'rsatmangiz qayerda, mijoz xatining matni qayerda ekanini adashtirmaydi. Bu himoya ham: begona matn ichiga yashirilgan ko'rsatmalar ishlash ehtimoli kamayadi.
+
+**5. Murakkabni bosqichlarga bo'ling.** «Shartnomani tahlil qilib javob yoz» o'rniga — avval «asosiy shartlarni yozib chiq», keyin «xavflarni top», keyin «javob tuz». Modeldan avval fikrlashni, keyin xulosa berishni to'g'ridan-to'g'ri so'rash mumkin.
+
+## Yomon va yaxshi so'rov
+
+**Yomon:** «Yetkazib berishdan norozi mijozga javob yoz».
+
+**Yaxshi:** «Sen Toshkentdagi internet-do'kon nomidan javob berasan. Quyida — mijozning xabari va bizning yetkazib berish qoidalarimiz. Javobni mijoz tilida, 80 so'zgacha, xushmuomala, qoidalarda yo'q va'dalarsiz yoz. Agar savol qoidalarda bo'lmasa — operator bilan bog'lanishni taklif qil. Format: faqat javob matni».
+
+Ikkinchi so'rov uzunroq, lekin uchta tuzatish aylanmasini tejaydi.
+
+## Ko'p uchraydigan xatolar
+
+- **Ma'lumot o'rniga «prompt kutubxonasi»ni saqlash.** Ichida sizning faktlaringiz bo'lmasa, yuzta shablon yordam bermaydi.
+- **Natijani tekshirmaslik.** Yaxshi prompt bitta omadli javobda emas, 20–30 ta real misolda tekshiriladi. Buni qanday qilishni [AI sifatini baholash](/uz/blog/ai-sifatini-baholash) haqidagi maqolada ko'rib chiqqanmiz.
+- **Chatga hamma narsani tashlash.** Pasport ma'lumotlari, parollar va boshqalarning shaxsiy ma'lumotlari ommaviy chat-botga yuborilmaydi. Batafsil — [AI'ga qaysi ma'lumotlarni bermaslik kerak](/uz/blog/aiga-qaysi-malumotlarni-bermaslik-kerak) maqolasida.
+- **Promptni ko'r-ko'rona qayta yozish.** Bir vaqtda bitta narsani o'zgartiring va o'sha misollarda solishtiring.
+
+## Bu O'zbekiston uchun nimani anglatadi
+
+Mahalliy xususiyat — ikki til va aralash yozuv. Agar mijozlar o'zbekcha lotinda yozsa, ko'rsatmalar va hujjatlar esa ruscha bo'lsa, buni so'rovda to'g'ridan-to'g'ri ko'rsatish kerak: qaysi tilda javob berish va aralash matn bilan nima qilish. Tekshirishni «chiroyli» test iboralarida emas, mijozlarning haqiqiy xabarlarida qilish kerak.
+
+## Bizning bahoyimiz: 10 dan 7.5
+
+Prompt muhandisligini har kuni AI bilan ishlaydigan xodimlar va tadbirkorlar uchun ko'nikma sifatida baholaymiz. Afzalliklari: bir necha kunda o'rganiladi, darhol vaqt tejaydi va ChatGPT, Claude va boshqa modellar uchun birdek foydali. Kamchiliklari: yaxshi ma'lumot va real misollarda tekshiruvsiz eng zo'r prompt ham qutqarmaydi, «maxfiy iboralar» kurslari esa allaqachon eskirgan narsani sotadi. Xulosa — «zo'r»: o'rganish kerak, lekin sehrli so'zlar to'plami sifatida emas, topshiriq qo'yish mahorati sifatida.
+
+**Manbalar:**
+- [Anthropic: Effective context engineering for AI agents (2025-yil sentyabr)](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)
+- [Anthropic: Prompt engineering overview — hujjatlar](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview)
+- [OpenAI: Prompt engineering — qo'llanma](https://platform.openai.com/docs/guides/prompt-engineering)
+- [Thoughtworks Technology Radar: Context engineering](https://www.thoughtworks.com/radar/techniques/context-engineering)
