@@ -3260,3 +3260,8 @@ body {
     justify-content: center;
   }
 }
+
+/* phones: the globe stage is about as tall as the screen is wide */
+@media (max-width: 700px) {
+  .lv-stage { height: clamp(330px, 100vw, 440px); }
+}

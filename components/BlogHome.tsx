@@ -43,7 +43,7 @@ export function BlogHome({ locale }: { locale: Locale }) {
   const verdictLabel = (rating: number) => verdictText(rating, t);
   const meta = (post: Post) => postMeta(post, locale);
 
-  const boardItems: BoardItem[] = [...rated, ...opinions.slice(0, Math.max(0, 15 - rated.length))].slice(0, 15).map((post) => ({
+  const boardItems: BoardItem[] = [...rated, ...opinions.slice(0, Math.max(0, 30 - rated.length))].slice(0, 30).map((post) => ({
     href: `/${locale}/blog/${post.slug}`,
     label: shortLabel(post.title),
     title: post.title,
