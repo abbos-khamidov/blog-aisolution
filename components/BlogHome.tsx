@@ -8,7 +8,7 @@ import { ScoreBoard, type BoardItem } from "./live/ScoreBoard";
 import { ClustersSection } from "./ClustersSection";
 import { FeedSection, postMeta, verdictKind, verdictText } from "./FeedSection";
 import { BroadcastScene, CoreScene, SignalScene } from "./live/SectionScenes";
-import { StarSky } from "./live/StarSky";
+import { NeuralSky } from "./live/NeuralSky";
 import type { Locale } from "@/lib/i18n";
 import { dictionary } from "@/lib/i18n";
 import {
@@ -77,7 +77,7 @@ export function BlogHome({ locale }: { locale: Locale }) {
         <section className="lv-hero" aria-labelledby="hero-title">
           <div className="lv-sky" aria-hidden="true" />
           <div className="lv-bg">
-            <StarSky />
+            <NeuralSky />
           </div>
           <div className="lv-hero-copy">
             <p className="lv-kicker">
