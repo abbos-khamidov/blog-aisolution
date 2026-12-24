@@ -8,7 +8,7 @@ import { ScoreBoard, type BoardItem } from "./live/ScoreBoard";
 import { ClustersSection } from "./ClustersSection";
 import { FeedSection, postMeta, verdictKind, verdictText } from "./FeedSection";
 import { BroadcastScene, CoreScene, SignalScene } from "./live/SectionScenes";
-import { StarSky } from "./live/StarSky";
+import { NeuralSky } from "./live/NeuralSky";
 import type { Locale } from "@/lib/i18n";
 import { dictionary } from "@/lib/i18n";
 import {
@@ -43,7 +43,7 @@ export function BlogHome({ locale }: { locale: Locale }) {
   const verdictLabel = (rating: number) => verdictText(rating, t);
   const meta = (post: Post) => postMeta(post, locale);
 
-  const boardItems: BoardItem[] = [...rated, ...opinions.slice(0, Math.max(0, 15 - rated.length))].slice(0, 15).map((post) => ({
+  const boardItems: BoardItem[] = [...rated, ...opinions.slice(0, Math.max(0, 30 - rated.length))].slice(0, 30).map((post) => ({
     href: `/${locale}/blog/${post.slug}`,
     label: shortLabel(post.title),
     title: post.title,
@@ -77,7 +77,7 @@ export function BlogHome({ locale }: { locale: Locale }) {
         <section className="lv-hero" aria-labelledby="hero-title">
           <div className="lv-sky" aria-hidden="true" />
           <div className="lv-bg">
-            <StarSky />
+            <NeuralSky />
           </div>
           <div className="lv-hero-copy">
             <p className="lv-kicker">
