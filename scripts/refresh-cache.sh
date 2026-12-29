@@ -6,7 +6,7 @@
 set -euo pipefail
 
 SITE="${SITE:-https://blog.aisolution.uz}"
-APP="${APP:-http://127.0.0.1:3001}"
+APP="${APP:-http://127.0.0.1:3002}"   # port of the pm2 app, the same as in the nginx upstream
 CACHE_DIR="${CACHE_DIR:-/var/cache/nginx/blog}"
 
 curl -fsS --retry 30 --retry-delay 1 --retry-connrefused --max-time 10 -o /dev/null "$APP/ru"
