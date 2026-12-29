@@ -1,6 +1,7 @@
 import { type Author, listAuthors, resolveAuthor } from "./authors";
 import { clusterMeta, type Post } from "./content";
 import { type Locale, locales } from "./i18n";
+import { YOUTUBE_URL } from "./social";
 
 /**
  * Organization.@id and Person.@id deliberately live on the MAIN domain, not
@@ -98,10 +99,8 @@ export interface JsonLdGraph {
   "@graph": JsonLdNode[];
 }
 
-// claude.md gives only this one sameAs URL as a real, confirmed value — the
-// Clutch/Crunchbase/LinkedIn entries in the spec are literal "..." placeholders.
-// Do not invent URLs here; add real ones when they exist.
-const ORGANIZATION_SAME_AS = ["https://www.wikidata.org/wiki/Q140288424"];
+// Confirmed company profiles only. Do not invent URLs here; add real ones when they exist.
+const ORGANIZATION_SAME_AS = ["https://www.wikidata.org/wiki/Q140288424", YOUTUBE_URL];
 
 export function buildOrganizationNode(): OrganizationNode {
   const founder = listAuthors().find((author) => author.isFounder);

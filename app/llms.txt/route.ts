@@ -1,5 +1,6 @@
 import { getPublishedPosts } from "@/lib/content";
 import { locales } from "@/lib/i18n";
+import { YOUTUBE_URL } from "@/lib/social";
 
 const BASE = "https://blog.aisolution.uz";
 
@@ -13,6 +14,7 @@ export function GET() {
     "> Экспертный блог AISolution (Ташкент): разборы ИИ-рынка Узбекистана и Центральной Азии, стартапов, инструментов и внедрения ИИ в бизнес. Это мнение компании; каждая статья подписана автором и содержит ссылки на источники.",
     "",
     "Основной сайт: https://aisolution.uz",
+    `YouTube: ${YOUTUBE_URL}`,
     `Языки: ${locales.join(", ")}. RSS: ${BASE}/ru/feed.xml, ${BASE}/uz/feed.xml`,
     ""
   ];

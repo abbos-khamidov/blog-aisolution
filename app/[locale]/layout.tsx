@@ -8,6 +8,7 @@ import { Analytics } from "@/components/Analytics";
 import { SelectionClearButton } from "@/components/SelectionClearButton";
 import { SubscribePopup } from "@/components/SubscribePopup";
 import { dictionary, getLocale, locales, type Locale } from "@/lib/i18n";
+import { YOUTUBE_URL } from "@/lib/social";
 import { themeInitScript } from "@/lib/theme";
 
 // Onest: a modern grotesque with full Cyrillic + Latin, so ru and uz pages
@@ -136,9 +137,17 @@ export default async function LocaleLayout({ children, params }: Props) {
               <small>{t.footerTagline}</small>
             </div>
           </div>
-          <Link className="footer-link" href="https://aisolution.uz">
-            aisolution.uz <span aria-hidden="true">→</span>
-          </Link>
+          <div className="footer-links">
+            <a className="telegram-link" href={YOUTUBE_URL} target="_blank" rel="noopener" aria-label="YouTube" title="YouTube">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5.5 5.5h13a3 3 0 0 1 3 3v7a3 3 0 0 1-3 3h-13a3 3 0 0 1-3-3v-7a3 3 0 0 1 3-3Z" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" />
+                <path d="m10 9 5 3-5 3Z" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" />
+              </svg>
+            </a>
+            <Link className="footer-link" href="https://aisolution.uz">
+              aisolution.uz <span aria-hidden="true">→</span>
+            </Link>
+          </div>
         </footer>
         <SelectionClearButton locale={locale} />
         <SubscribePopup locale={locale} />

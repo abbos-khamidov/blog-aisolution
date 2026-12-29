@@ -1083,6 +1083,12 @@ h3 {
   font-weight: 600;
 }
 
+.footer-links {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
 /* ---------- article ---------- */
 
 .article-view {
