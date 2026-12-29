@@ -5,10 +5,10 @@ self.addEventListener("push", (event) => {
   try {
     payload = event.data.json();
   } catch {
-    payload = { title: "AISOLUTION", body: event.data.text() };
+    payload = { title: "AISolution", body: event.data.text() };
   }
 
-  const title = payload.title || "AISOLUTION";
+  const title = payload.title || "AISolution";
   const options = {
     body: payload.body || "",
     icon: "/brand/site-mark-round.png",

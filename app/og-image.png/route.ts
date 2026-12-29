@@ -24,7 +24,7 @@ export async function GET() {
   <rect x="88" y="88" width="1024" height="454" rx="36" ry="36" fill="#f8f1de" stroke="#07070c" stroke-width="8" filter="url(#shadow)"/>
   <rect x="132" y="132" width="88" height="88" rx="22" ry="22" fill="#d8ff2b" stroke="#07070c" stroke-width="5"/>
   <image href="data:image/png;base64,${logo.toString("base64")}" x="143" y="143" width="66" height="66" />
-  <text x="248" y="178" fill="#07070c" font-family="Inter, Arial, sans-serif" font-size="38" font-weight="900" letter-spacing="0.5">AISOLUTION BLOG</text>
+  <text x="248" y="178" fill="#07070c" font-family="Inter, Arial, sans-serif" font-size="38" font-weight="900" letter-spacing="0.5">AISolution Blog</text>
   <text x="248" y="228" fill="#ff5b1f" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="1.4">STARTUP VERDICTS</text>
   <text x="132" y="342" fill="#07070c" font-family="Inter, Arial, sans-serif" font-size="66" font-weight="900">Оцениваем стартапы</text>
   <text x="132" y="410" fill="#07070c" font-family="Inter, Arial, sans-serif" font-size="66" font-weight="900">без реверансов</text>

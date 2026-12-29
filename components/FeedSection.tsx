@@ -29,7 +29,7 @@ export function postMeta(post: Post, locale: Locale): string {
 /** Same rules as the old feed pills (components/FeedFilter.tsx), precomputed per post. */
 function feedTags(post: Post): string[] {
   const tags: string[] = [];
-  if (post.coverLabel === "AISOLUTION") tags.push("aisolution");
+  if (post.coverLabel === "AISolution") tags.push("aisolution");
   if (post.category === "startup" || post.category === "product") tags.push(post.category);
   if (post.coverLabel === "AI EDUCATION") tags.push("education");
   if (post.topicCluster === "mnenie") tags.push("mnenie");
@@ -62,7 +62,7 @@ export function FeedSection({ locale, headingAs = "h2", heading }: { locale: Loc
     { key: "all", label: locale === "ru" ? "Все" : "Barchasi" },
     { key: "startup", label: locale === "ru" ? "Стартапы" : "Startaplar" },
     { key: "product", label: locale === "ru" ? "Продукты" : "Mahsulotlar" },
-    { key: "aisolution", label: "AISOLUTION" },
+    { key: "aisolution", label: "AISolution" },
     { key: "education", label: locale === "ru" ? "AI обучение" : "AI ta'lim" },
     { key: "mnenie", label: t.navOpinion }
   ].filter((f) => f.key === "all" || rows.some((row) => row.tags.includes(f.key)));

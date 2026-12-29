@@ -80,16 +80,16 @@ export const authors: Record<string, Author> = {
   aisolution: {
     key: "aisolution",
     name: {
-      ru: "AISOLUTION Editorial",
-      uz: "AISOLUTION editorial"
+      ru: "AISolution Editorial",
+      uz: "AISolution editorial"
     },
     role: {
       ru: "Редакционный desk",
       uz: "Tahririyat desk"
     },
     bio: {
-      ru: "Редакция AISOLUTION отделяет мнение от счета: что мы видим в продукте, куда смотрит рынок и почему вывод не должен быть случайным.",
-      uz: "AISOLUTION tahririyati fikrni hisobdan ajratadi: mahsulotda nimani ko'ramiz, bozor qayerga qarayapti va xulosa nega tasodifiy bo'lmasligi kerak."
+      ru: "Редакция AISolution отделяет мнение от счета: что мы видим в продукте, куда смотрит рынок и почему вывод не должен быть случайным.",
+      uz: "AISolution tahririyati fikrni hisobdan ajratadi: mahsulotda nimani ko'ramiz, bozor qayerga qarayapti va xulosa nega tasodifiy bo'lmasligi kerak."
     },
     image: "/authors/aisolution-editorial.svg",
     sameAs: [],
