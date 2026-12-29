@@ -150,7 +150,7 @@ export async function makeCover({ file, eyebrow, title, subtitle, icon }) {
   if (!icons[icon]) throw new Error(`${file}: unknown icon "${icon}" (available: ${Object.keys(icons).join(", ")})`);
 
   const label = await textLayer(
-    `<span foreground="${LIME}" letter_spacing="3000">● ${escapeMarkup(eyebrow.toUpperCase())} · AI SOLUTION</span>`,
+    `<span foreground="${LIME}" letter_spacing="3000">● ${escapeMarkup(eyebrow.toUpperCase())} · AISolution</span>`,
     "JetBrains Mono 15"
   );
   const head = await titleLayer(title);

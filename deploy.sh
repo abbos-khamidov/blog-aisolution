@@ -14,3 +14,6 @@ pm2 save
 
 # push notifications for posts published since the last deploy
 npm run notify:new-posts
+
+# robots and readers get the new pages and covers right away; a failure here does not undo the deploy
+bash scripts/refresh-cache.sh || echo "[cache] refresh failed, old copies expire on their own"
